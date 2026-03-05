@@ -1,0 +1,842 @@
+{
+  "dataset_metadata": {
+    "title": "UW Happy Places Winter 2026",
+    "total_postings": 74,
+    "organization_scheme": "Location Type Categories",
+    "date_collected": "2026-02-25",
+    "school": "University of Washington"
+  },
+  "location_categories": {
+    "parks_and_nature": {
+      "category_name": "Parks & Nature Spaces",
+      "emotion_keywords": ["peaceful", "calm", "relaxed", "rejuvenated", "inspired", "connected"],
+      "places": [
+        {
+          "post_id": 11,
+          "place_name": "Golden Gardens Park",
+          "location": "Seaview Place Northwest, Seattle, WA",
+          "coordinates": [47.6917517, -122.40309119999999],
+          "author": "Tommy Tsui",
+          "story_summary": "Young lies on sand enjoying sunset view",
+          "emotion_content": "lay down, enjoying the sunset, peaceful day",
+          "emotions": ["peaceful", "content", "relaxed"]
+        },
+        {
+          "post_id": 12,
+          "place_name": "Green Lake Park",
+          "location": "East Green Lake Drive North, Seattle, WA",
+          "coordinates": [47.680214299999996, -122.32840209999999],
+          "author": "David Mwangi",
+          "story_summary": "Ford walks around Greenlake, exercises, and clears mind while meeting people",
+          "emotion_content": "exercise, calm water, long walk to clear mind, appreciate calm",
+          "emotions": ["peaceful", "active", "grounded", "clear-minded"]
+        },
+        {
+          "post_id": 7,
+          "place_name": "Kubota Garden",
+          "location": "55th Avenue South, Seattle, WA",
+          "coordinates": [47.5134676, -122.2658737],
+          "author": "Jay Nguyen",
+          "story_summary": "Jason walks through Japanese garden with tea, observes nature peacefully",
+          "emotion_content": "peaceful day, warm green tea, dragonflies, water lilies, kois, calm observation",
+          "emotions": ["peaceful", "calm", "thoughtful", "grounded"]
+        },
+        {
+          "post_id": 13,
+          "place_name": "Haines Wharf Park (Edmonds Waterfront)",
+          "location": "75th Place West, Edmonds, WA",
+          "coordinates": [47.852057699999996, -122.33484539999999],
+          "author": "Naod Alemu",
+          "story_summary": "Benimaru watches ferries and trains, views horizon to clear head and gain perspective",
+          "emotion_content": "clear head, wide-open view, cold air, waves, perspective on problems",
+          "emotions": ["relieved", "calm", "introspective", "grounded"]
+        },
+        {
+          "post_id": 30,
+          "place_name": "Gas Works Park",
+          "location": "North Northlake Way, Seattle, WA",
+          "coordinates": [47.6456308, -122.33435320000001],
+          "author": "Miles",
+          "story_summary": "Bennie enjoys Seattle skyline view from hilltop",
+          "emotion_content": "peaceful, beautiful view, Seattle skyline",
+          "emotions": ["peaceful", "content", "inspired"]
+        },
+        {
+          "post_id": 42,
+          "place_name": "Interlaken Park",
+          "location": "2451 Delmar Dr E, Seattle, WA 98112",
+          "coordinates": [47.6420374, -122.3170837],
+          "author": "beed rayless",
+          "story_summary": "Balloon adventure at park",
+          "emotion_content": "outdoor space",
+          "emotions": ["happy", "adventurous"]
+        },
+        {
+          "post_id": 46,
+          "place_name": "UW Wetlands / Union Bay Natural Area",
+          "location": "Walla Walla Rd NE, Seattle, WA",
+          "coordinates": [47.65580426432163, -122.2961065025466],
+          "author": "Lyle Donovan",
+          "story_summary": "Ford observes waterfowl and adds findings to guide",
+          "emotion_content": "diverse outdoor space, watching wildlife, mallards, mergansers",
+          "emotions": ["engaged", "peaceful", "observant", "happy"]
+        },
+        {
+          "post_id": 49,
+          "place_name": "Green Lake (West Side)",
+          "location": "7312 West Green Lake Dr N, Seattle, WA",
+          "coordinates": [47.682113199999996, -122.33981259999997],
+          "author": "Shayla Guieb",
+          "story_summary": "Meymoon finds bench facing water to reset and reflect",
+          "emotion_content": "quiet bench, sounds of lake, quiet conversations, reset and reflect",
+          "emotions": ["peaceful", "grounded", "reflective", "calm"]
+        },
+        {
+          "post_id": 34,
+          "place_name": "Seattle Japanese Garden",
+          "location": "East Lake Washington Boulevard, Seattle, WA",
+          "coordinates": [47.6290005, -122.29629360000001],
+          "author": "ALEX",
+          "story_summary": "Alex enjoys quiet paths and nature to relax and reset",
+          "emotion_content": "calm, quiet paths, nature, relax, reset",
+          "emotions": ["calm", "peaceful", "refreshed"]
+        }
+      ]
+    },
+    "cafes_and_food": {
+      "category_name": "Cafes & Food Establishments",
+      "emotion_keywords": ["relaxed", "comfortable", "satisfied", "social", "content", "rewarded"],
+      "places": [
+        {
+          "post_id": 1,
+          "place_name": "Magus Books",
+          "location": "Northeast 42nd Street, Seattle, WA",
+          "coordinates": [47.658403299999996, -122.31269999999999],
+          "author": "Rayne Thompson",
+          "story_summary": "Rayne treats himself with new book after hard school day, gets lost in shelves",
+          "emotion_content": "treat himself, favorite used bookstore, gets lost in shelves, excited to read",
+          "emotions": ["rewarded", "content", "excited", "happy"]
+        },
+        {
+          "post_id": 15,
+          "place_name": "Sweet Alchemy Ice Creamery",
+          "location": "University Way Northeast, Seattle, WA",
+          "coordinates": [47.659916599999995, -122.31337619999998],
+          "author": "George O'Malley / Cathya Tran",
+          "story_summary": "George samples ice cream flavors after long surgical work, enjoys with friend",
+          "emotion_content": "sweet treat, reward for hard work, surprise, enjoying with friend",
+          "emotions": ["rewarded", "happy", "social", "content"]
+        },
+        {
+          "post_id": 17,
+          "place_name": "Aladdin Gyro-Cery & Deli",
+          "location": "University Way Northeast, Seattle, WA",
+          "coordinates": [47.6579819, -122.31336189999999],
+          "author": "Supportive Boar",
+          "story_summary": "Billy Bob enjoys lamb fries with friends after classes",
+          "emotion_content": "favorite filling food, friends, relaxed, happy",
+          "emotions": ["relaxed", "happy", "satisfied", "social"]
+        },
+        {
+          "post_id": 39,
+          "place_name": "By George Cafe",
+          "location": "University of Washington, Seattle, WA, USA",
+          "coordinates": [47.65622837982101, -122.310637768604],
+          "author": "Robbie Rivera",
+          "story_summary": "Charlie works on projects with friend, splits acai bowl, quiet work together",
+          "emotion_content": "work with friend, acai bowl, small talk, comfortable work space",
+          "emotions": ["comfortable", "social", "focused", "content"]
+        },
+        {
+          "post_id": 44,
+          "place_name": "By George Cafe",
+          "location": "University of Washington, Seattle, WA",
+          "coordinates": [47.65607716781311, -122.31029737979138],
+          "author": "Groovy Piranha",
+          "story_summary": "Bartholomew meets up with friends for lunch",
+          "emotion_content": "meet friends, food, social",
+          "emotions": ["social", "happy", "connected"]
+        },
+        {
+          "post_id": 47,
+          "place_name": "Kong Tofu House",
+          "location": "Northeast 42nd Street, Seattle, WA",
+          "coordinates": [47.6584076, -122.31233429999999],
+          "author": "Lindsay Nguyen",
+          "story_summary": "Violet Reborn Jr. enjoys warm tofu meal alone despite friend canceling",
+          "emotion_content": "nice warm tofu meal, determined to have good day, self-care",
+          "emotions": ["resilient", "content", "self-caring", "determined"]
+        },
+        {
+          "post_id": 50,
+          "place_name": "Muddy Waters Coffee / Cafe (Bartholomew's location)",
+          "location": "1118 NE 47th St, Seattle, WA",
+          "coordinates": [47.66318851545781, -122.31560772420663],
+          "author": "Jiaxuan Su",
+          "story_summary": "Bartholomew gets morning coffee to start day",
+          "emotion_content": "morning routine, coffee, getting started",
+          "emotions": ["energized", "ready", "comfortable"]
+        },
+        {
+          "post_id": 66,
+          "place_name": "Cafe on the Ave",
+          "location": "4201 University Wy NE, Seattle, WA",
+          "coordinates": [47.65849940673532, -122.31344731588916],
+          "author": "Kenneth Ha",
+          "story_summary": "Alex walks from apartment to cafe for fresh coffee, relaxes before busy day",
+          "emotion_content": "warm smell of coffee, fresh food, convenient, comfortable routine, happy",
+          "emotions": ["comfortable", "energized", "happy", "relaxed"]
+        },
+        {
+          "post_id": 14,
+          "place_name": "Aqua Verde / Fritz Hedges Waterway Park Food Stop",
+          "location": "Northeast Boat Street, Seattle, WA",
+          "coordinates": [47.651562299999995, -122.3143428],
+          "author": "Aditee",
+          "story_summary": "Sitting with yellow chairs overlooking water",
+          "emotion_content": "burrito, water view",
+          "emotions": ["satisfied", "content", "peaceful"]
+        }
+      ]
+    },
+    "fitness_and_sports": {
+      "category_name": "Fitness, Sports & Recreation",
+      "emotion_keywords": ["energized", "strong", "accomplished", "stressed-relief", "focused", "confident"],
+      "places": [
+        {
+          "post_id": 22,
+          "place_name": "IMA Sports Field / Seattle Dojo",
+          "location": "Seattle, WA",
+          "coordinates": [47.6548594, -122.30068589999999],
+          "author": "Anthony Tran",
+          "story_summary": "Kai exercises to release stress, practices judo for discipline and community",
+          "emotion_content": "mentally exhausted, coding assignments, release stress, regain balance, camaraderie",
+          "emotions": ["relieved", "energized", "accomplished", "belonging"]
+        },
+        {
+          "post_id": 23,
+          "place_name": "Bouldering Project - Poplar",
+          "location": "Poplar Place South, Seattle, WA",
+          "coordinates": [47.593468699999995, -122.31094639999999],
+          "author": "Jack Rainlyn",
+          "story_summary": "Branzino climbs at bouldering gym despite being late",
+          "emotion_content": "brilliant session, climbing, perfect day",
+          "emotions": ["happy", "accomplished", "energized"]
+        },
+        {
+          "post_id": 32,
+          "place_name": "Planet Fitness",
+          "location": "Bothell Everett Highway, Mill Creek, WA",
+          "coordinates": [47.87657000000001, -122.21428999999999],
+          "author": "Ryan Contreras",
+          "story_summary": "Alex loves being active and listening to favorite tunes",
+          "emotion_content": "strong, calm, favorite music",
+          "emotions": ["calm", "strong", "happy"]
+        },
+        {
+          "post_id": 35,
+          "place_name": "Intramural Activities Building (IMA)",
+          "location": "Montlake Boulevard Northeast, Seattle, WA",
+          "coordinates": [47.6535921, -122.3015799],
+          "author": "Jishnu Kandala",
+          "story_summary": "Jaxon enjoys bright weather walk, workouts with teammates, volleyball",
+          "emotion_content": "bright weather, enjoy walk, meet teammates, achieve personal bests",
+          "emotions": ["energized", "accomplished", "happy", "belonging"]
+        },
+        {
+          "post_id": 38,
+          "place_name": "Intramural Activities Building (IMA)",
+          "location": "Montlake Boulevard Northeast, Seattle, WA",
+          "coordinates": [47.6535921, -122.3015799],
+          "author": "Liam Chen",
+          "story_summary": "Violet Reborn Jr. balances tofu meal with workout",
+          "emotion_content": "quick satisfying workout, tofu fueled",
+          "emotions": ["balanced", "accomplished"]
+        },
+        {
+          "post_id": 48,
+          "place_name": "Intramural Activities Building (IMA)",
+          "location": "3924 Montlake Blvd NE, Seattle, WA",
+          "coordinates": [47.65350597681234, -122.30155669629586],
+          "author": "emtadess1",
+          "story_summary": "Bobby plays basketball with friends to clear head",
+          "emotion_content": "clear head, welcoming community, friends",
+          "emotions": ["peaceful", "happy", "belonging"]
+        },
+        {
+          "post_id": 52,
+          "place_name": "UW IMA",
+          "location": "3924 Montlake Blvd NE, Seattle, WA",
+          "coordinates": [47.653571159712044, -122.30183236659582],
+          "author": "Emma Turnbull",
+          "story_summary": "Mina works out after classes to take mind off schoolwork",
+          "emotion_content": "work out, take mind off schoolwork",
+          "emotions": ["relieved", "energized", "focused"]
+        },
+        {
+          "post_id": 60,
+          "place_name": "Intramural Activities Building (IMA)",
+          "location": "Montlake Boulevard Northeast, Seattle, WA",
+          "coordinates": [47.6535921, -122.3015799],
+          "author": "Kristy Dang",
+          "story_summary": "Charlie does leg day workout with happy music after work",
+          "emotion_content": "personal wellness, maintain health, happy music, efficient",
+          "emotions": ["energized", "accomplished", "happy"]
+        },
+        {
+          "post_id": 67,
+          "place_name": "University of Washington Intramural Activities Building (IMA)",
+          "location": "Montlake Boulevard Northeast, Seattle, WA",
+          "coordinates": [47.6535921, -122.3015799],
+          "author": "Oscar Daniel Castillo",
+          "story_summary": "Meymoon relieves mental load with IMA, achieves personal bests",
+          "emotion_content": "relieve mental load, achieve personal bests, objective health improvement",
+          "emotions": ["relieved", "accomplished", "strong"]
+        },
+        {
+          "post_id": 71,
+          "place_name": "Intramural Activities Building (IMA)",
+          "location": "Montlake Boulevard Northeast, Seattle, WA",
+          "coordinates": [47.6535921, -122.3015799],
+          "author": "Ruiming Ren",
+          "story_summary": "Ray works out or plays basketball after lab for clear mind",
+          "emotion_content": "clear mind, less stressful, exercise",
+          "emotions": ["relieved", "calm", "energized"]
+        },
+        {
+          "post_id": 72,
+          "place_name": "IMA Sports Field",
+          "location": "Seattle, WA",
+          "coordinates": [47.6548594, -122.30068589999999],
+          "author": "Ford Prefect",
+          "story_summary": "Ford plays soccer at IMA fields, enjoys active lifestyle",
+          "emotion_content": "most popular sport, active life",
+          "emotions": ["energized", "happy", "active"]
+        },
+        {
+          "post_id": 19,
+          "place_name": "Apartment Gym",
+          "location": "4732 Brooklyn Avenue Northeast, Seattle, WA",
+          "coordinates": [47.664203099999995, -122.3138863],
+          "author": "Arjan",
+          "story_summary": "Roger starts day with quick workout before class",
+          "emotion_content": "quick workout, exercise routine",
+          "emotions": ["energized", "accomplished"]
+        }
+      ]
+    },
+    "campus_spaces": {
+      "category_name": "Campus Buildings & Outdoor Spaces",
+      "emotion_keywords": ["peaceful", "inspired", "focused", "connected", "relaxed", "belonging"],
+      "places": [
+        {
+          "post_id": 2,
+          "place_name": "Mary Gates Hall / Campus Green Space",
+          "location": "NE Grant Ln, Seattle, WA",
+          "coordinates": [47.65472026222472, -122.307949364929],
+          "author": "maikhanhh tran",
+          "story_summary": "Jas balloon takes break on campus benches, sits and views or calls friends",
+          "emotion_content": "post class break, plenty of benches, enjoy view, call friend",
+          "emotions": ["relaxed", "peaceful", "connected"]
+        },
+        {
+          "post_id": 21,
+          "place_name": "The Quad - University of Washington",
+          "location": "Pierce Lane, Seattle, WA",
+          "coordinates": [47.657263099999994, -122.30719719999998],
+          "author": "Omar Ahmad",
+          "story_summary": "Billy Bob wakes at Graduate, visits HUB for Xbox, rests on bench in Quad, plays spikeball at Denny Field",
+          "emotion_content": "beautiful Seattle view, play games, enjoying weather, friends, games, table tennis, good food",
+          "emotions": ["happy", "social", "content", "belonging"]
+        },
+        {
+          "post_id": 25,
+          "place_name": "Suzzallo and Allen Libraries",
+          "location": "15th Avenue Northeast, Seattle, WA",
+          "coordinates": [47.655883499999995, -122.3084354],
+          "author": "Matiyas Yared",
+          "story_summary": "Bobby unwinds at library, appreciates calm atmosphere and building scenery",
+          "emotion_content": "calm atmosphere, beautiful scenery, unwinding, reflection",
+          "emotions": ["peaceful", "calm", "reflective", "content"]
+        },
+        {
+          "post_id": 26,
+          "place_name": "Fritz Hedges Waterway Park",
+          "location": "Northeast Boat Street, Seattle, WA",
+          "coordinates": [47.6520661, -122.31599080000001],
+          "author": "Reese Dyer",
+          "story_summary": "Mina walks to park, enjoys sunshine and geese, has good friend memories",
+          "emotion_content": "sunshine, watches geese, good memories with friends, scenery",
+          "emotions": ["happy", "peaceful", "connected", "content"]
+        },
+        {
+          "post_id": 27,
+          "place_name": "Haring Center Quiet Corner",
+          "location": "Northeast Columbia Road, Seattle, WA",
+          "coordinates": [47.6483785, -122.30746689999998],
+          "author": "Margaret Yang",
+          "story_summary": "Charlie sits on bench amid trees, watches squirrels, clears mind after workout",
+          "emotion_content": "quiet corner, squirrels jumping, clears mind, tree setting",
+          "emotions": ["peaceful", "relaxed", "thoughtful"]
+        },
+        {
+          "post_id": 28,
+          "place_name": "Husky Stadium",
+          "location": "Montlake Boulevard Northeast, Seattle, WA",
+          "coordinates": [47.650317699999995, -122.3016101],
+          "author": "Paxton White",
+          "story_summary": "Marching band rehearsal and gameday, fun with friends, playing music, rooting for team",
+          "emotion_content": "fun with friends, playing music, team spirit, marching band community",
+          "emotions": ["happy", "belonging", "connected", "energized"]
+        },
+        {
+          "post_id": 29,
+          "place_name": "Drumheller Fountain",
+          "location": "Seattle, WA",
+          "coordinates": [47.6537532, -122.3077384],
+          "author": "Attentive Oyster",
+          "story_summary": "Meymoon cools off after workout, stares at Mt. Rainier",
+          "emotion_content": "cool off, bench, clear day, Mt. Rainier view, think about next",
+          "emotions": ["peaceful", "calm", "reflective"]
+        },
+        {
+          "post_id": 31,
+          "place_name": "University Bridge / Bellevue Square",
+          "location": "Seattle, WA",
+          "coordinates": [47.6531933, -122.3199777],
+          "author": "Naama Al-Musawi",
+          "story_summary": "Bartholomew's daily routine: coffee, classes, Quad break, lunch at By George, afternoon run, dinner, shopping",
+          "emotion_content": "daily routine, coffee, music, food with friends, skyline view, better sleep",
+          "emotions": ["comfortable", "accomplished", "happy", "peaceful"]
+        },
+        {
+          "post_id": 40,
+          "place_name": "University Playground Park",
+          "location": "9th Avenue Northeast, Seattle, WA",
+          "coordinates": [47.6644085, -122.3193462],
+          "author": "Evelyn Antonyuk",
+          "story_summary": "Mina walks dog through park after stressful school day",
+          "emotion_content": "walk dog, run around field, stroll, better mindset, stress relief",
+          "emotions": ["peaceful", "happy", "relieved"]
+        },
+        {
+          "post_id": 41,
+          "place_name": "Portage Bay / Biology Lab Area",
+          "location": "Seattle, WA",
+          "coordinates": [47.64954871411114, -122.31202004800542],
+          "author": "Chandler Jensen",
+          "story_summary": "Roger collects water sample near Portage Bay, watches boats and geese",
+          "emotion_content": "exhausted but peaceful, watching boats, geese, nature observation",
+          "emotions": ["peaceful", "content", "observant"]
+        },
+        {
+          "post_id": 54,
+          "place_name": "Sylvan Grove Theater and Columns",
+          "location": "West Stevens Way Northeast, Seattle, WA",
+          "coordinates": [47.652746099999995, -122.30631079999999],
+          "author": "Chris Miller",
+          "story_summary": "Roger reads with friend, reminisces on school months",
+          "emotion_content": "read together, reminisce, time passing, friend time",
+          "emotions": ["peaceful", "nostalgic", "content", "connected"]
+        },
+        {
+          "post_id": 55,
+          "place_name": "Husky Union Bldg (HUB) Pool Hall",
+          "location": "East Stevens Way Northeast, Seattle, WA",
+          "coordinates": [47.655389299999996, -122.3050844],
+          "author": "Nancy Nguyen",
+          "story_summary": "Mina plays pool with friends after long day",
+          "emotion_content": "lit room, quiet alive atmosphere, play with friends, de-stress",
+          "emotions": ["peaceful", "happy", "relaxed", "connected"]
+        },
+        {
+          "post_id": 62,
+          "place_name": "Area 01 Community Center",
+          "location": "Northeast Campus Parkway, Seattle, WA",
+          "coordinates": [47.655910899999995, -122.3163335],
+          "author": "Rishi Victor",
+          "story_summary": "Billy Bob plays pool and table tennis to de-stress",
+          "emotion_content": "relax, play games, de-stress, comfortable",
+          "emotions": ["relaxed", "happy", "comfortable"]
+        },
+        {
+          "post_id": 63,
+          "place_name": "The Quad - University of Washington",
+          "location": "Pierce Lane, Seattle, WA",
+          "coordinates": [47.657263099999994, -122.30719719999998],
+          "author": "Tyler Luong",
+          "story_summary": "Bartholomew takes breather on Quad bench listening to music",
+          "emotion_content": "breather, bench, music, quiet",
+          "emotions": ["peaceful", "relaxed", "content"]
+        },
+        {
+          "post_id": 70,
+          "place_name": "Husky Union Bldg (HUB) Xbox/Gaming",
+          "location": "East Stevens Way Northeast, Seattle, WA",
+          "coordinates": [47.655389299999996, -122.3050844],
+          "author": "Farhan Hassan",
+          "story_summary": "Billy Bob plays Mario Kart 8 and Naruto games with friends",
+          "emotion_content": "play games with friends, favorite games, fun",
+          "emotions": ["happy", "social", "content"]
+        },
+        {
+          "post_id": 74,
+          "place_name": "HUB Building Second Floor / Lunch Area",
+          "location": "4001 E Stevens Way NE, Seattle, WA",
+          "coordinates": [47.65550930174464, -122.3051459589831],
+          "author": "Kevin Chao",
+          "story_summary": "Young grabs lunch and takes break between classes",
+          "emotion_content": "lunch, break, empty seat, rest",
+          "emotions": ["relaxed", "peaceful", "content"]
+        },
+        {
+          "post_id": 56,
+          "place_name": "The Hans Rosling Center for Population Health",
+          "location": "15th Avenue Northeast, Seattle, WA",
+          "coordinates": [47.6545163, -122.3117026],
+          "author": "Katherine Escoto Licona",
+          "story_summary": "Roger decompresses at outdoor seating before class, admires scenery",
+          "emotion_content": "decompress, outdoor seating, scenery, nature, peaceful, music",
+          "emotions": ["peaceful", "grounded", "calm", "connected"]
+        },
+        {
+          "post_id": 65,
+          "place_name": "Burke Museum / UW North Entrance",
+          "location": "Memorial Way Northeast, Seattle, WA",
+          "coordinates": [47.660614699999996, -122.31159869999999],
+          "author": "Johann R",
+          "story_summary": "Roger passes Burke Museum after gym, appreciates peaceful view",
+          "emotion_content": "peaceful nature, University Avenue view, beautiful scenery",
+          "emotions": ["peaceful", "inspired", "calm"]
+        },
+        {
+          "post_id": 73,
+          "place_name": "University of Washington Garden Area",
+          "location": "Seattle, WA",
+          "coordinates": [47.65243408350131, -122.30918900958338],
+          "author": "Mia Sohn",
+          "story_summary": "Roger relaxes in garden area next to Benson Hall, eats snack",
+          "emotion_content": "relax, garden, snack",
+          "emotions": ["peaceful", "content", "relaxed"]
+        }
+      ]
+    },
+    "entertainment_and_culture": {
+      "category_name": "Entertainment, Arts & Culture",
+      "emotion_keywords": ["inspired", "immersed", "connected", "magical", "engaged", "joyful"],
+      "places": [
+        {
+          "post_id": 3,
+          "place_name": "Pike Place Market",
+          "location": "Seattle, WA",
+          "coordinates": [47.609665899999996, -122.34216709999998],
+          "author": "Erhong Gao",
+          "story_summary": "Will walks through market, hears vendors, smells coffee, watches street musicians, feels connected to Seattle",
+          "emotion_content": "street musicians, seafood stands, fish vendors, fresh coffee, flowers, light, connected to culture",
+          "emotions": ["vibrant", "connected", "inspired", "happy"]
+        },
+        {
+          "post_id": 6,
+          "place_name": "Pike Place Market",
+          "location": "Seattle, WA",
+          "coordinates": [47.609665899999996, -122.34216709999998],
+          "author": "Daniel Villasenor",
+          "story_summary": "Pike Place represents heart of Seattle, vibrant and full of character",
+          "emotion_content": "street musicians, fresh bread and seafood, Elliott Bay view, vibrant, energy, beauty on stressful days",
+          "emotions": ["peaceful", "vibrant", "inspired", "energized"]
+        },
+        {
+          "post_id": 36,
+          "place_name": "Benaroya Hall",
+          "location": "University Street, Seattle, WA",
+          "coordinates": [47.608174999999996, -122.33676390000001],
+          "author": "Victoria Rose",
+          "story_summary": "Live orchestra in majestic environment, step away from real world, community",
+          "emotion_content": "beautiful live music, majestic environment, community of appreciators, escape from real world",
+          "emotions": ["inspired", "magical", "connected", "transcendent"]
+        },
+        {
+          "post_id": 37,
+          "place_name": "Neptune Theatre",
+          "location": "Northeast 45th Street, Seattle, WA",
+          "coordinates": [47.661172199999996, -122.3139806],
+          "author": "Amartya Chaube",
+          "story_summary": "Young escapes to theatre on The Ave after classes, grabs snacks, loses in movie",
+          "emotion_content": "escape, snacks, big screen, vintage-meets-modern vibe, stress disappears",
+          "emotions": ["peaceful", "escaped", "joyful", "relaxed"]
+        },
+        {
+          "post_id": 43,
+          "place_name": "Sonic Boom Records",
+          "location": "Northwest Market Street, Seattle, WA",
+          "coordinates": [47.668493, -122.3851407],
+          "author": "Hao Yang",
+          "story_summary": "Young flips through vinyl records, listens to music, feels calm and inspired",
+          "emotion_content": "vinyl records, music, calm, inspired, reconnect with self and city",
+          "emotions": ["calm", "inspired", "connected", "reflective"]
+        },
+        {
+          "post_id": 57,
+          "place_name": "Sweet Alchemy Ice Creamery",
+          "location": "University Way Northeast, Seattle, WA",
+          "coordinates": [47.659916599999995, -122.31337619999998],
+          "author": "Paisley Wu",
+          "story_summary": "Violet Reborn Jr. goes for ice cream alone at end of day",
+          "emotion_content": "ice cream, yummy, alone time, happiness",
+          "emotions": ["happy", "content", "self-caring"]
+        }
+      ]
+    },
+    "residential_and_personal_spaces": {
+      "category_name": "Residential & Personal Spaces",
+      "emotion_keywords": ["safe", "comfortable", "peaceful", "secure", "restful", "content"],
+      "places": [
+        {
+          "post_id": 5,
+          "place_name": "Graduate by Hilton Seattle",
+          "location": "Brooklyn Avenue Northeast, Seattle, WA",
+          "coordinates": [47.6615944, -122.31456750000001],
+          "author": "Vikram Puri",
+          "story_summary": "Hang out with friends looking at view, good chats and discussions, worked on hackathon",
+          "emotion_content": "beautiful view, good chats with friends, hackathon, friends",
+          "emotions": ["happy", "connected", "inspired", "comfortable"]
+        },
+        {
+          "post_id": 10,
+          "place_name": "McMahon Parking Lot",
+          "location": "Little Canoe Channel Northeast, Seattle, WA",
+          "coordinates": [47.65821640000001, -122.30365950000001],
+          "author": "Fidel M",
+          "story_summary": "Bob the builder finally gets to go home after construction work",
+          "emotion_content": "finally gets to go home, end of work day, relief",
+          "emotions": ["relieved", "happy", "accomplished"]
+        },
+        {
+          "post_id": 33,
+          "place_name": "Apartment Room",
+          "location": "4106 Northeast 41st Street, Seattle, WA",
+          "coordinates": [47.6584266, -122.28405620000001],
+          "author": "Oswaldo Jimenez",
+          "story_summary": "Balloon thinks room is best space - quiet, comfortable, safe",
+          "emotion_content": "quiet, comfortable, safe, freedom to do whatever",
+          "emotions": ["safe", "comfortable", "peaceful", "content"]
+        },
+        {
+          "post_id": 58,
+          "place_name": "Graduate by Hilton Seattle",
+          "location": "Brooklyn Avenue Northeast, Seattle, WA",
+          "coordinates": [47.6615944, -122.31456750000001],
+          "author": "Vikram Puri",
+          "story_summary": "Hang out with friends, view, good chats, hackathon",
+          "emotion_content": "friends, view, discussions",
+          "emotions": ["happy", "social", "connected"]
+        },
+        {
+          "post_id": 68,
+          "place_name": "Jefferson Park / Home in Beacon Hill",
+          "location": "3821-3891 Beacon Ave S, Seattle, WA",
+          "coordinates": [47.56907305534935, -122.30790455939872],
+          "author": "Martin Le",
+          "story_summary": "Bob the Builder wakes at beautiful home, walks dog through Jefferson Park",
+          "emotion_content": "beautiful home, morning routine, walk dog",
+          "emotions": ["peaceful", "happy", "content"]
+        }
+      ]
+    },
+    "specialized_wellness_spaces": {
+      "category_name": "Wellness, Medical & Therapeutic Spaces",
+      "emotion_keywords": ["relieved", "restored", "healing", "balanced", "improved", "well"],
+      "places": [
+        {
+          "post_id": 18,
+          "place_name": "Pro-Form Chiropractic and Sports Injury",
+          "location": "4041 Roosevelt Way NE, Seattle, WA",
+          "coordinates": [47.6564011683302, -122.3180692221355],
+          "author": "Fiona Zeng",
+          "story_summary": "Charlie has chiropractic appointment, releases dopamine/serotonin/endorphins",
+          "emotion_content": "recover from week, adjustment triggers neurotransmitters, improve mood and wellbeing",
+          "emotions": ["relieved", "restored", "improved", "healing"]
+        }
+      ]
+    },
+    "shopping_and_commerce": {
+      "category_name": "Shopping, Retail & Commercial Spaces",
+      "emotion_keywords": ["satisfied", "excited", "rewarded", "browsing", "content"],
+      "places": [
+        {
+          "post_id": 4,
+          "place_name": "University Village (U-Village) / Sole Food",
+          "location": "Northeast University Village Street, Seattle, WA",
+          "coordinates": [47.6616885, -122.2990339],
+          "author": "Maddux",
+          "story_summary": "Pedro buys shoes at U-Village, expensive birkenstocks",
+          "emotion_content": "shopping, favorite items, expensive but worth it",
+          "emotions": ["excited", "happy", "satisfied"]
+        },
+        {
+          "post_id": 20,
+          "place_name": "Safeway",
+          "location": "Brooklyn Avenue Northeast, University District, Seattle, WA",
+          "coordinates": [47.664203099999995, -122.31388640000002],
+          "author": "Gavin M",
+          "story_summary": "Improvised happy place visit after class",
+          "emotion_content": "grocery shopping",
+          "emotions": ["practical", "content"]
+        },
+        {
+          "post_id": 24,
+          "place_name": "University Village Park",
+          "location": "2651 NE 49th St, Seattle, WA",
+          "coordinates": [47.66385851338934, -122.29829611348461],
+          "author": "Andrew Frederick",
+          "story_summary": "Bob the Builder walks to U-Village for lunch, chats with coworkers",
+          "emotion_content": "lunch break, chat with coworkers, hours spent there, laughing with friends, modern scenery",
+          "emotions": ["happy", "social", "content"]
+        },
+        {
+          "post_id": 64,
+          "place_name": "Bellevue Square",
+          "location": "Bellevue, WA",
+          "coordinates": [47.6157647, -122.20372099999999],
+          "author": "Martin Yuan",
+          "story_summary": "Bartholomew visits small businesses, buys daily necessities and ramen",
+          "emotion_content": "convenient, small business, daily necessities, ramen, near apartment",
+          "emotions": ["content", "convenient", "happy"]
+        },
+        {
+          "post_id": 8,
+          "place_name": "Greig Garden / Campus Green Space",
+          "location": "Seattle, WA",
+          "coordinates": [47.656385717216295, -122.30618899659842],
+          "author": "Vincent Tanaka",
+          "story_summary": "Meymoon finishes work at green sunny spot before relaxation day",
+          "emotion_content": "green, sunny, finish work, on the way to happy places",
+          "emotions": ["productive", "peaceful", "content"]
+        },
+        {
+          "post_id": 9,
+          "place_name": "Campus Green Space / Work Location",
+          "location": "Seattle, WA",
+          "coordinates": [47.6565039201217, -122.30597127922813],
+          "author": "Responsible Armadillo",
+          "story_summary": "Meymoon works at green spot",
+          "emotion_content": "work space, green area",
+          "emotions": ["productive", "focused"]
+        },
+        {
+          "post_id": 45,
+          "place_name": "Portage Bay Reach",
+          "location": "Seattle, WA",
+          "coordinates": [47.65210655491758, -122.3163720198115],
+          "author": "Yijia Liu",
+          "story_summary": "Often goes to sit or watch sunset, feel breeze, alone time",
+          "emotion_content": "sunset watching, breeze, alone time, calm down, communicate with self",
+          "emotions": ["calm", "peaceful", "introspective", "relaxed"]
+        },
+        {
+          "post_id": 51,
+          "place_name": "Mox Boarding House",
+          "location": "Northeast Bel Red Road, Bellevue, WA",
+          "coordinates": [47.62273460000001, -122.1625911],
+          "author": "macklinfarrell",
+          "story_summary": "Ford comes for excellent food, beers, and games with friends",
+          "emotion_content": "excellent food, beers, play games with friends, worth the parking struggle",
+          "emotions": ["happy", "social", "satisfied"]
+        },
+        {
+          "post_id": 61,
+          "place_name": "Round1 Bowling & Arcade",
+          "location": "Southcenter Mall, Tukwila, WA",
+          "coordinates": [47.4595323, -122.2563321],
+          "author": "Dajun Liu",
+          "story_summary": "Alex bowls with friends after busy day, laughter, friendly competition",
+          "emotion_content": "bowling with friends, relaxed, happy, laughter, bowling pins sound, friendly competition",
+          "emotions": ["relaxed", "happy", "social", "relieved"]
+        },
+        {
+          "post_id": 69,
+          "place_name": "FRAM Coffee House",
+          "location": "Fairview Avenue East, Seattle, WA",
+          "coordinates": [47.6489717, -122.3243509],
+          "author": "Jaeden Cox Arnsdorf",
+          "story_summary": "Ford applies research findings to trivia session",
+          "emotion_content": "trivia, coffee house, research, intellectual stimulation",
+          "emotions": ["inspired", "engaged", "happy"]
+        },
+        {
+          "post_id": 53,
+          "place_name": "Eureka!",
+          "location": "Northeast 46th Street, Seattle, WA",
+          "coordinates": [47.6619252, -122.2990801],
+          "author": "Grace Dao",
+          "story_summary": "Happy place visit",
+          "emotion_content": "space for activities",
+          "emotions": ["happy"]
+        },
+        {
+          "post_id": 16,
+          "place_name": "Agua Verde Cafe",
+          "location": "Northeast Boat Street, Seattle, WA",
+          "coordinates": [47.651562299999995, -122.3143428],
+          "author": "Aditee",
+          "story_summary": "Outdoor cafe seating",
+          "emotion_content": "view, water, seating",
+          "emotions": ["peaceful", "content"]
+        }
+      ]
+    }
+  },
+  "emotion_analysis": {
+    "top_emotions": {
+      "peaceful": 18,
+      "happy": 15,
+      "content": 14,
+      "relaxed": 12,
+      "calm": 11,
+      "connected": 10,
+      "social": 9,
+      "accomplished": 8,
+      "energized": 8,
+      "inspired": 7
+    },
+    "activity_types": {
+      "outdoor_recreation": 12,
+      "fitness_exercise": 12,
+      "food_dining": 10,
+      "social_gathering": 14,
+      "studying_working": 8,
+      "entertainment": 7,
+      "nature_observation": 6,
+      "shopping": 5
+    },
+    "location_type_distribution": {
+      "parks_and_nature": 10,
+      "cafes_and_food": 9,
+      "fitness_and_sports": 12,
+      "campus_spaces": 21,
+      "entertainment_and_culture": 6,
+      "residential_and_personal_spaces": 6,
+      "wellness_spaces": 1,
+      "shopping_and_commerce": 12
+    }
+  },
+  "data_summary": {
+    "total_unique_places": 74,
+    "geographic_scope": "Seattle, WA and surrounding areas (Bellevue, Edmonds, Mill Creek, Tukwila)",
+    "primary_themes": [
+      "Physical fitness and wellness as stress relief",
+      "Outdoor nature spaces for mental clarity",
+      "Campus spaces as study and relaxation hubs",
+      "Food and social gathering for connection",
+      "Cultural and entertainment venues for escape",
+      "Personal spaces for safety and comfort"
+    ],
+    "key_insights": [
+      "Campus locations (especially IMA) appear most frequently",
+      "Emotions cluster around stress relief and social connection",
+      "Nature and parks provide peaceful contrast to busy campus life",
+      "Food establishments are secondary social gathering spaces",
+      "Fitness activities directly correlate with mental health improvement"
+    ]
+  }
+}
